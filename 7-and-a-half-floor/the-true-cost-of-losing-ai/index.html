@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Is Offline — Let’s Go for Coffee and Wait! · Research, Floor 7½</title>
+<meta name="description" content="The true cost of losing AI for 48 hours, for one team, one country, and the world.">
+<meta name="author" content="Markus van Kempen">
+<link rel="canonical" href="https://markusvankempen.github.io/7-and-a-half-floor/the-true-cost-of-losing-ai/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Is Offline — Let’s Go for Coffee and Wait!">
+<meta property="og:description" content="The true cost of losing AI for 48 hours, for one team, one country, and the world.">
+<meta property="og:url" content="https://markusvankempen.github.io/7-and-a-half-floor/the-true-cost-of-losing-ai/">
+<meta property="og:image" content="https://markusvankempen.github.io/7-and-a-half-floor/the-true-cost-of-losing-ai/images/hero-true-cost-of-losing-ai.jpg">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta property="article:author" content="Markus van Kempen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Is Offline — Let’s Go for Coffee and Wait!">
+<meta name="twitter:description" content="The true cost of losing AI for 48 hours, for one team, one country, and the world.">
+<meta name="twitter:image" content="https://markusvankempen.github.io/7-and-a-half-floor/the-true-cost-of-losing-ai/images/hero-true-cost-of-losing-ai.jpg">
+<style>
+  :root { --bg:#0f1f18; --panel:#14281f; --text:#e6eee8; --muted:#9db3a6;
+          --mint:#6fd9a8; --lime:#c8ea4a; --coral:#f0624d; --line:#25402f; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family: Georgia, "Times New Roman", serif; font-size:20px; line-height:1.65;
+         border-top:9px solid var(--coral); }
+  .mono { font-family:"SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+  .wrap { max-width:740px; margin:0 auto; padding:0 22px; }
+  nav.top { padding:22px 0 0; font-size:14px; letter-spacing:2px; text-transform:uppercase; }
+  nav.top a { color:var(--mint); text-decoration:none; }
+  nav.top a:hover { color:var(--lime); }
+  .eyebrow { margin:1.6em 0 0; color:var(--mint); font-size:14px; letter-spacing:3px; text-transform:uppercase; }
+  h1 { margin:0.3em 0 0.15em; color:#fff; font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+       font-size:46px; line-height:1.1; letter-spacing:-1.5px; }
+  .deck { margin:0.4em 0 1.4em; color:var(--mint); font-size:22px; font-style:italic; }
+  h2 { margin:2.2em 0 0.5em; color:var(--lime); font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+       font-size:28px; line-height:1.25; letter-spacing:-0.5px; }
+  h3 { margin:1.8em 0 0.4em; color:var(--lime); font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+       font-size:22px; line-height:1.3; letter-spacing:-0.3px; }
+  p { margin:0 0 1.1em; }
+  strong { color:#fff; }
+  em { color:#d3e2d8; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--lime); }
+  ul, ol { margin:0 0 1.4em; padding-left:1.3em; }
+  li { margin-bottom:0.6em; }
+  li::marker { color:var(--mint); }
+  blockquote { margin:0 0 1.4em; padding:2px 0 2px 18px; border-left:4px solid var(--mint); color:#d3e2d8; font-style:italic; }
+  blockquote p { margin:0.4em 0; }
+  code { font-family:"SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+         font-size:0.85em; background:var(--panel); color:var(--lime);
+         padding:2px 6px; border-radius:4px; }
+  pre { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+        padding:16px 18px; overflow-x:auto; font-family:"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+        font-size:15px; line-height:1.55; color:var(--text); margin:0 0 1.4em; }
+  pre code { background:none; padding:0; font-size:inherit; color:inherit; border-radius:0; }
+  img { max-width:100%; height:auto; }
+  .illustration { display:block; width:100%; height:auto; margin:2em 0; border-radius:8px; }
+  hr { border:0; border-top:1px solid var(--line); margin:2.4em 0 1.4em; }
+  footer { padding:8px 0 60px; font-size:14px; color:var(--muted); }
+  footer p { margin:0 0 0.6em; }
+  @media (max-width:600px) { body{font-size:18px;} h2{font-size:24px;} h1{font-size:34px;} .deck{font-size:19px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top mono"><a href="https://markusvankempen.github.io/7-and-a-half-floor/">&larr; Floor 7&frac12;</a></nav>
+  <p class="eyebrow mono">Research &middot; December 2026</p>
+  <h1>AI Is Offline &mdash; Let&rsquo;s Go for Coffee and Wait!</h1>
+  <p class="deck">The true cost of losing AI for 48 hours, for one team, one country, and the world.</p>
+  <img class="illustration" src="images/hero-true-cost-of-losing-ai.jpg" alt="AI Is Offline — Let’s Go for Coffee and Wait! The True Cost of Losing AI." width="1344" height="756">
+  <article>
+
+<p>While I was making the illustrations for this article, my AI image generator stopped working.</p>
+<p><code>HTTP 503: No capacity available for model on the server.</code></p>
+<p>I retried. Same error. A few minutes later, same error again. I could have opened a drawing tool and tried to draw a bearded developer and a robot myself. I didn&rsquo;t. I waited, and came back to it that afternoon.</p>
+<p>That&rsquo;s a small, funny version of the question this article is about: <strong>when the AI goes down, do we actually still work, or do we just wait for it to come back?</strong></p>
+<p>Now scale it up. Picture a normal Tuesday at a mid-size U.S. technology company&mdash;say, 200 engineers and 300 people across product, operations, support, and business roles.</p>
+<p>At 10:14 AM, the company&rsquo;s primary AI service goes down. The IDE assistant throws connection errors. The agentic CLI hangs. The automated PR reviewer stalls. The internal knowledge assistant stops answering.</p>
+<p>At 10:15 AM, Slack lights up: <em>&ldquo;Is AI down for anyone else?&rdquo;</em></p>
+<p>By 10:20 AM, half the floor is standing around the coffee machine.</p>
+<p>And it isn&rsquo;t just developers. Product, operations, support, finance, and management are all refreshing the same status page. Someone opens a file to push a ticket through manually, scrolls through hundreds of lines of code the AI generated last week, sighs, and checks the status page again.</p>
+<p>It feels like a quirky, unexpected break. Until you put a price tag on the chatter.</p>
+<p>For that single company, two days offline quietly wipes out roughly <strong>$840,000</strong> before a client penalty lands. For a services firm that is lost billable work. For a product company it is payroll that still leaves the building, plus a release that slips. Every casual hour at the coffee machine is burning tens of thousands of dollars.</p>
+<p>The average behind that number is a mixed team: engineering output down about 60%, other knowledge work about 50%. Person by person, working in code the AI wrote, the drop is often steeper&mdash;from 2&ndash;3&times; down to half your old manual pace. That&rsquo;s the 0.5&times; crash further down. <em>(Hypothetical; the payroll split is in the appendix.)</em></p>
+<p>So why are we stalled? Because manual work is slower? Because the AI wrote so much of the code that we don&rsquo;t fully understand it anymore? Or because our tools and approvals are wired to a single provider?</p>
+<p>Most likely it&rsquo;s all three.</p>
+
+<hr>
+
+<h2>Wait it out, or reverse-engineer?</h2>
+<p>In theory, if AI disappears for a few hours, people should just switch to manual mode and keep going.</p>
+<p>In practice, that&rsquo;s rarely how it plays out.</p>
+<p>First, there&rsquo;s the obvious friction. A task that takes three minutes with an assistant suddenly looks like forty-five minutes of boilerplate, doc-hunting, and test wiring.</p>
+<p>Second, and more serious, is <strong>comprehension debt</strong>. When an AI wrote the scaffolding, the glue code, the migrations, and the helper functions across six files, the human usually understood the <em>intent</em> and checked the <em>behavior</em>, without ever loading every line into their head.</p>
+<p>Picking that work up cold means reading code you didn&rsquo;t write, reconstructing its assumptions, and rebuilding a mental model from scratch. Inheriting any unfamiliar codebase is slow, but AI-generated code makes it worse: it arrives faster and in larger volume than a human could have written it, and often without the design conversations that normally build shared understanding. For a non-trivial service, getting back into the code can take hours to days, depending on its size, its tests, and its documentation.</p>
+<p>So the sensible-feeling move becomes waiting. Check the status page. Clear some email. Grab another coffee. Don&rsquo;t touch the complex module until the assistant is back.</p>
+
+<hr>
+
+<h2>The hidden fracture: social debt inside the team</h2>
+<p>Right alongside comprehension debt sits a quieter, more corrosive problem: <strong>social debt</strong>.</p>
+<p>Teams used to share context through pair programming, architecture whiteboarding, and codebase walkthroughs. Increasingly, &ldquo;just ask the AI to explain the repo&rdquo; replaced those conversations.</p>
+<p>During an outage, the code hasn&rsquo;t vanished&mdash;it&rsquo;s still sitting right there in Git. It&rsquo;s more like waking up one morning to find that your team&rsquo;s codebase and internal docs have been translated into a language nobody speaks fluently anymore. <strong>The artifact still exists, but the translation layer just went offline.</strong></p>
+<p>And here is what most discussions miss: that missing translation layer does not hit everyone on the team the same way.</p>
+<img class="illustration" src="images/comic-social-debt-fracture.jpg" alt="The Blinking Cursor vs. The Human Bottleneck: Social Debt During an AI Outage" width="1344" height="756" loading="lazy">
+<p><strong>The blinking-cursor moment for a junior.</strong> A developer who entered the industry with an assistant always sitting in the IDE doesn&rsquo;t just slow down when it disappears&mdash;they can hit near-total paralysis. When modern tooling autocompletes entire modules and abstracts away terminal commands, losing the assistant means staring at a blinking cursor without the syntax or debugging muscle memory to even know where to start.</p>
+<p>That blank cursor can collapse a smart junior&rsquo;s confidence on the spot. They suddenly wonder whether they can do the job without the machine. Under a deadline, and afraid of looking stuck, some will ship a fragile, half-understood change just to show activity.</p>
+<p><strong>The senior veteran gets punished for their experience.</strong> You might assume the ten-year veteran sails right through the outage because they remember how to read raw code and work in the terminal. Instead, they get buried. Without AI quietly answering basic questions and explaining modules on demand, five stuck teammates immediately line up at the senior engineer&rsquo;s desk&mdash;or flood their DMs. The veteran becomes the single human bottleneck for the entire department&rsquo;s comprehension debt.</p>
+<p><strong>Code reviews lose their neutral mediator.</strong> On a normal day, AI summarizes pull requests, explains messy diffs, and softens rough edges without ego. Take that away, and stressed colleagues are suddenly handing each other raw, unfiltered criticism over 500 lines of unfamiliar logic neither of them fully grasps. Friction, defensiveness, and finger-pointing spike fast.</p>
+<p>Social debt isn&rsquo;t just a scheduling delay. Left unchecked during a multi-day outage, it wears down trust, confidence, and culture across the team.</p>
+
+<hr>
+
+<h2>Why we don&rsquo;t just drop back to &ldquo;pre-AI speed&rdquo;</h2>
+<p>Let&rsquo;s skip the fuzzy percentages and talk in plain numbers.</p>
+<p>Personally, with AI support, I easily work 2&times; to 3&times; faster than I used to. So on paper, the expectation sounds tidy: <em>&ldquo;If AI goes down, we simply drop from 2&ndash;3&times; back down to our old 1&times; pre-AI speed.&rdquo;</em></p>
+<p>In reality, we don&rsquo;t land at 1&times;. <strong>We crash well below it&mdash;often down to 0.5&times; (half our old manual speed) or worse.</strong></p>
+<p>Why? Because before AI, you were moving at 1&times; through code <em>you</em> wrote and held in your head. Without AI today, you aren&rsquo;t just typing slower&mdash;you&rsquo;re suddenly crawling through unfamiliar code <em>the AI</em> wrote, trying to understand what it did before you can safely change a single line. That doesn&rsquo;t take you back to pre-AI speed. It puts you well below it.</p>
+<img class="illustration" src="images/comic-expectation-vs-reality.jpg" alt="What We Expect (2–3x to 1x) vs. What Actually Happens (2–3x to 0.5x) during an AI outage" width="1344" height="756" loading="lazy">
+<p>Here&rsquo;s why.</p>
+<p><strong>Our workflows were rebuilt around AI.</strong> Schedules and commitments now quietly assume AI-assisted speed. Teams took on unfamiliar frameworks and tools because an AI could fill the knowledge gap on demand. Codebases grew faster and larger. When the AI disappears, you&rsquo;re holding AI-sized commitments and AI-sized complexity with human-only bandwidth.</p>
+<p><strong>Half-finished work loses its context.</strong> Today the state of a multi-file change often lives in a running session with an agent that has mapped out five services, drafted half a migration, and tracked the edge cases. If the tool drops mid-feature, rebuilding that context from diffs you barely typed yourself eats hours, even for experienced engineers.</p>
+<p><strong>The pipeline freezes, not just the editor.</strong> AI now sits inside PR summaries and code reviews, CI failure triage, test generation, security scanning, dependency patching, incident log analysis, and internal Q&amp;A bots. When the provider goes down, several stages of delivery stop at the same time.</p>
+
+<hr>
+
+<h2>Now zoom out: 48 hours offline (and the Day 3 hangover)</h2>
+<p>A two-hour hiccup is an annoyance: wait it out. Past a couple of hours, switch. A two-day outage is a different animal.</p>
+<p>It isn&rsquo;t one person. It&rsquo;s an entire organization, across every department. And it isn&rsquo;t one company. It&rsquo;s every customer of that provider across a country, a continent, a timezone, hitting the same wall as the workday rolls from Europe to North America to Asia-Pacific.</p>
+<p>Past the 24-hour mark, you start to wonder what else quietly stops working&mdash;and what starts breaking.</p>
+<p><strong>Security patching.</strong> This may be the most underestimated risk. Many organizations now lean on AI to triage CVEs, analyze unfamiliar dependency chains, summarize security logs, and draft patches. Picture an outage that coincides with a newly disclosed zero-day. Teams that are already behind on patching would be slower to respond exactly when minutes matter. It&rsquo;s the scenario security teams should rehearse.</p>
+<p><strong>The Shadow-AI data-leak reflex.</strong> Even without an external attacker, an outage creates an instant insider security risk. At 11:30 AM with a hard 2:00 PM client deadline and an offline corporate AI, not everyone stays at the coffee machine. Some people quietly open a personal browser tab, log into a free consumer model, and paste proprietary source code, customer logs, or contract terms straight into an unapproved tool just to get the job done. Without an approved backup, an availability outage turns into a data-leak incident.</p>
+<p><strong>Client delivery and contracts.</strong> Deadlines don&rsquo;t pause because a cloud API returned <code>503</code>. Fixed-price projects, milestone contracts, and client SLAs were estimated at AI-assisted speed. Across that 200-person U.S. engineering team, at about $100 an hour fully loaded, every fully stalled hour burns $20,000 in payroll (or $12,000 an hour in lost output at a 60% stall)&mdash;before SLA credits or milestone penalties. The billable multiple on top of that is a services-firm problem. A product company loses the release date instead.</p>
+<p><strong>Everything beyond code.</strong> Support triage, multilingual replies, legal review, compliance checks, finance analysis, and automated back-office workflows all slow down at once.</p>
+<p><strong>The Day 3 hangover.</strong> Even when the status page finally turns green at hour 48, normal velocity doesn&rsquo;t magically resume. Every queued CI job, PR bot, support backlog, and impatient engineer hits the recovered API simultaneously&mdash;triggering a fresh wave of rate limits. Partial manual edits made during the outage collide with prior AI-generated code, creating merge conflicts and rework. A 48-hour blackout routinely takes another day or two to clean up.</p>
+<p>Honestly, if a major AI platform ever goes dark for two full days, someone should plot AI downtime against coffee sales. And, somewhere after hour 24, against beer sales. 😉</p>
+<img class="illustration" src="images/comic-48-hour-outage-timeline.jpg" alt="48-Hour AI Outage Escalation: Hour 1 Coffee Spike, Hour 12 Ripple Effect, Hour 24–48 Beer Spike" width="1344" height="756" loading="lazy">
+
+<hr>
+
+<h2>Zooming out to the macro bill</h2>
+<blockquote><p>Every number here is hypothetical back-of-the-envelope math built on rough, illustrative assumptions&mdash;not an audited financial study or an economic forecast. Real impact varies widely by company, industry, and fallback readiness. The full workings are in the appendix at the end.</p></blockquote>
+<p>First, a fair pushback: every AI provider going down at once is far-fetched, short of a major shared cloud or network failure. People have alternatives, <em>if</em> they&rsquo;ve set them up.</p>
+<p>The realistic scenario is one major provider going down for 48 hours. That still stalls millions of people whose core workflow runs on that provider, even with rival models online, for three reasons:</p>
+<p><strong>Approvals.</strong> Many companies approve only one AI vendor through legal, security, and privacy review. At 10:15 AM on Tuesday, policy doesn&rsquo;t allow an employee to paste company code or customer data into an unapproved competitor.</p>
+<p><strong>Wiring.</strong> IDE plugins, single sign-on, internal agents, MCP servers, and CI bots are connected to one provider. You can&rsquo;t swap them on a whim.</p>
+<p><strong>Overloaded rivals.</strong> The teams that <em>do</em> switch all hit the remaining providers at the same moment, which triggers rate limits and <code>503</code> errors there too.</p>
+<p>Scale that 60%/50% stall up from a single 500-person U.S. company ($336K in payroll, or about $840K for a services firm) to a 10,000-person enterprise, a country, and the global economy, and the order of magnitude looks like this:</p>
+<img class="illustration" src="images/table-48hr-hypothetical-cost.jpg" alt="48 Hours Offline: Hypothetical Cost by Scale" width="1344" height="756" loading="lazy">
+<p>The AI providers lose money too. At the revenue levels reported for <a href="https://www.axios.com/2026/10/08/openai-annualized-revenue-50-billion" target="_blank" rel="noopener">OpenAI</a> and <a href="https://techcrunch.com/2026/08/17/anthropics-annualized-revenue-surges-to-65b/" target="_blank" rel="noopener">Anthropic</a> in late 2026 (roughly $50B to $80B a year), two days of lost usage, SLA credits, and idle GPUs could plausibly cost one of them $250M to $1B. The bigger hit comes on day three, when customers who switched to a rival during the outage don&rsquo;t fully switch back.</p>
+<p>Look at the asymmetry: the provider might lose $250M to $1B, while the organizations depending on it lose <strong>$28B to $32B in direct labor alone&mdash;48&times; more at the midpoints of those ranges</strong>. That&rsquo;s why an SLA credit won&rsquo;t save you. A partial refund on your monthly token bill doesn&rsquo;t come close to covering two days of stalled teams, slipped contracts, Shadow-AI leaks, or a delayed security patch.</p>
+<p>Is this order of magnitude realistic? For comparison, the July 2024 CrowdStrike outage took days to fully recover from for many companies, and cost U.S. Fortune 500 companies alone an estimated $5.4 billion in direct losses, according to the insurer <a href="https://parametrixinsurance.com/press/crowdstrike-to-cost-fortune-500-5-4b-insured-loss-range-of-0-54b-1-08b" target="_blank" rel="noopener">Parametrix</a>. As AI becomes as embedded in daily work as operating systems and cloud infrastructure, a 48-hour AI outage plausibly lands in the same multi-billion-dollar range.</p>
+
+<hr>
+
+<h2>How do we prepare&mdash;and how do you get it approved?</h2>
+<p>Nobody is going to stop using AI to avoid outages. The upside is too big. The better move is to treat AI like electricity or cloud infrastructure: essential, fast, and guaranteed to fail occasionally.</p>
+<img class="illustration" src="images/comic-how-to-prepare.jpg" alt="AI Outage Survival Kit: Stay Moving Offline" width="1344" height="756" loading="lazy">
+<p>The catch? Most teams already know the technical fixes. The hard part isn&rsquo;t knowing what a local model or a backup AI provider is&mdash;it&rsquo;s getting budget, procurement, and schedule sign-off before an outage hits. If you walk into a budget review saying <em>&ldquo;an article warned about a 503 error,&rdquo;</em> you&rsquo;ll be told to accept the risk. You have to frame resilience in the language of financial risk, insurance, data security, and contract protection:</p>
+<p><strong>1. Keep smaller AI models ready to run locally.</strong> Keep capable open-weights models ready on laptops or on private servers for autocomplete, code search, and log reading. A laptop model keeps junior engineers out of blinking-cursor paralysis, removes the temptation to paste code into Shadow AI, and stops senior engineers from turning into full-time human help desks. Fresh zero-day triage still belongs to a person.</p>
+<p><strong>2. Write real documentation for humans.</strong> &ldquo;Just ask the AI to summarize the codebase&rdquo; isn&rsquo;t a documentation strategy. Keep architecture overviews, decision records, dependency maps, and incident and security runbooks written for people, so a team can get its bearings in an hour instead of losing days. <em>How to pitch the time:</em> <strong>&ldquo;This is comprehension debt. Pay it down, or a vendor outage freezes your most senior people.&rdquo;</strong></p>
+<p><strong>3. Get a backup AI provider approved before you need it.</strong> Take a second AI provider through legal, security, and procurement review now, then wire editors, CI pipelines, and internal tools so teams can fail over in minutes once the outage passes a couple of hours. <em>How to pitch procurement and finance:</em> <strong>&ldquo;Insurance against a six-figure outage&mdash;the same idea as multi-region failover after CrowdStrike.&rdquo;</strong></p>
+<p><strong>4. Don&rsquo;t merge what nobody understands.</strong> Don&rsquo;t ship critical or security-sensitive code that no one on the team can explain or patch without an AI assistant. Keep dependencies and security patches current before an outage takes away your tools.</p>
+<p><strong>5. Run &ldquo;manual mode&rdquo; drills.</strong> Don&rsquo;t sign client contracts and SLAs with zero slack for tool outages, and run the occasional incident drill, security exercise, or coding spike fully offline. It also gives junior engineers a safe, low-stakes way to build muscle memory before a real outage hits. <em>How to pitch product and business stakeholders:</em> <strong>&ldquo;A documented failover drill, so we can show we won&rsquo;t breach client SLAs when a vendor goes down.&rdquo;</strong></p>
+
+<hr>
+
+<h2>The bottom line</h2>
+<p>When my image generator threw <code>HTTP 503</code> while I was putting this article together, waiting until afternoon only cost me a few hours. For an organization wired into AI, the meter never stops running.</p>
+<p>When people joke, <em>&ldquo;AI is down&mdash;let&rsquo;s go for coffee and wait,&rdquo;</em> it gets a laugh because everyone recognizes the truth in it. Behind the joke is a new single point of failure. We didn&rsquo;t just adopt a faster tool. We wired whole organizations, security workflows, client commitments, and entire industries into remote models, while documentation, shared human context, and offline fallbacks quietly eroded.</p>
+<p>AI helps us build at astonishing speed. Just make sure you have documentation people can read, a local model on standby, a business case that gets resilience funded before you need it, and a better plan than waiting by the coffee machine (or heading to the pub) when the cloud takes two days off.</p>
+<p>So here&rsquo;s my question for you. Has an AI outage ever stalled your team? Did you dig back into the code yourself, switch to another provider, or grab a coffee and wait? And if your main AI went offline for 48 hours tomorrow, how ready would your organization really be? Tell me in the comments. I&rsquo;d love to hear how you plan for the downtime.</p>
+<p>Cheers,<br />
+Markus</p>
+<p>No bug 🐛 too small, no syntax too weird 🔍 🧐 🔨 🦾</p>
+
+<hr>
+
+<h2>Appendix: the full napkin math</h2>
+<p><em>All figures are hypothetical, order-of-magnitude estimates. Company totals show direct payroll burn and, for a services firm, estimated billable value at a 2.5&times; multiplier. For a product company, read the payroll as cost that still leaves and the practical hit as a slipped release. National and global figures count direct labor only, and only for people whose core workflow stops without the provider. They leave out SLA penalties, missed client milestones, Day 3 recovery rework, and security incidents.</em></p>
+<p><strong>Assumptions (two working days = 16 hours).</strong> Individually, heavy AI users working in AI-generated code can lose 75%&ndash;80% of their pace when dropping from 2&ndash;3&times; down to ~0.5&times;. Across a whole organization of mixed roles and tasks, we conservatively assume <strong>60% lost output</strong> for engineers whose core workflow depends on AI (9.6 hours lost over two days) and <strong>50% lost output</strong> for other knowledge workers in the same position (8.0 hours lost). Fully loaded labor cost is about $100/hour for U.S. engineers and $60/hour for U.S. knowledge workers, and a global blended $55/hour and $35/hour. The opening $840,000 uses the U.S. company below.</p>
+<p><strong>One U.S. company.</strong> 200 engineers &times; 9.6 hours &times; $100 = $192,000. 300 other staff &times; 8.0 hours &times; $60 = $144,000. Direct payroll burn: about <strong>$336,000</strong>. Applying a 2.5&times; services-firm billable multiplier puts lost billable output at about <strong>$840,000</strong> over 48 hours. A product company should treat $336,000 as the cash still walking out, and the larger figure as the cost of a slipped release. A large enterprise with 10,000 staff in the same mix: about <strong>$6.7 million</strong> in direct payroll, or <strong>$16.8 million</strong> if you apply the same services multiplier.</p>
+<p><strong>United States (direct labor floor).</strong> Counted here: people whose core workflow stops without cloud AI. About 2.7 million engineers (60% of roughly 4.5 million): 2.7M &times; 9.6 &times; $100 &approx; $2.6 billion. About 35 million knowledge workers: 35M &times; 8.0 &times; $60 &approx; $16.8 billion (combined ~$19.4B). If one major provider with a 35&ndash;40% share goes down: about <strong>$7&ndash;8 billion</strong>. If everything went down at once: about <strong>$19&ndash;20 billion</strong>.</p>
+<p><strong>Worldwide (direct labor floor).</strong> Same core-workflow test. About 18 million engineers (60% of roughly 30 million): 18M &times; 9.6 &times; $55 &approx; $9.5 billion. About 250 million knowledge workers: 250M &times; 8.0 &times; $35 = $70.0 billion (combined ~$79.5B). One major provider down (35&ndash;40% share): about <strong>$28&ndash;32 billion</strong>. Everything down at once: about <strong>$80 billion</strong>. The 48&times; asymmetry in the essay compares the midpoint of that $28&ndash;32B customer range ($30B) against the midpoint of the provider&rsquo;s $250M&ndash;$1B range ($625M).</p>
+<p><strong>One AI provider.</strong> At $50&ndash;80 billion a year, a provider takes in roughly $137&ndash;219 million a day ($50B/365 to $80B/365), or ~$274&ndash;438 million over 48 hours. Assuming 50&ndash;70% of revenue is usage-based, that&rsquo;s about <strong>$137&ndash;307 million</strong> in lost usage. A 48-hour outage is more than 60 times the roughly 43 minutes a month that a 99.9% SLA allows, which triggers the top credit tiers. Credits are capped and must be claimed, so a plausible range is $50&ndash;500 million. Add tens of millions a day in idle GPU and data-center commitments, and the 48-hour hit lands around <strong>$250 million to $1 billion</strong>.</p>
+
+<hr />
+<p><em>More in this series: <a href="../the-ai-jedi-mind-trick/">The AI Jedi Mind Trick</a> &middot; <a href="../dear-robot-leave-this-line-alone/">Dear Robot, Leave This Line Alone</a></em></p>
+  </article>
+  <hr>
+  <footer class="mono">
+    <p>Research &middot; Floor 7&frac12; &middot; Mind your head.</p>
+    <p><a href="https://markusvankempen.github.io/7-and-a-half-floor/">7-and-a-half-floor</a> &middot; <a href="https://www.linkedin.com/in/markusvankempen">LinkedIn</a> &middot; <a href="https://github.com/markusvankempen">GitHub</a></p>
+  </footer>
+</div>
+</body>
+</html>
