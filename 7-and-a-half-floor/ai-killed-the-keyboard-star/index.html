@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Killed the Keyboard Star · Research, Floor 7½</title>
+<meta name="description" content="What We Lost When Code Stopped Being Physical. From Commodore 64 type-ins to AI-generated code.">
+<meta name="author" content="Markus van Kempen">
+<link rel="canonical" href="https://markusvankempen.github.io/7-and-a-half-floor/ai-killed-the-keyboard-star/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Killed the Keyboard Star — What We Lost When Code Stopped Being Physical">
+<meta property="og:description" content="What happens when the software we depend on is no longer in our hands? A reflection on retrocomputing, cloud dependencies, and archival resilience.">
+<meta property="og:url" content="https://markusvankempen.github.io/7-and-a-half-floor/ai-killed-the-keyboard-star/">
+<meta property="og:image" content="https://markusvankempen.github.io/7-and-a-half-floor/ai-killed-the-keyboard-star/images/hero-ai-killed-the-keyboard-star.jpg">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta property="article:author" content="Markus van Kempen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Killed the Keyboard Star — What We Lost When Code Stopped Being Physical">
+<meta name="twitter:description" content="What We Lost When Code Stopped Being Physical. From Commodore 64 type-ins to AI-generated code.">
+<meta name="twitter:image" content="https://markusvankempen.github.io/7-and-a-half-floor/ai-killed-the-keyboard-star/images/hero-ai-killed-the-keyboard-star.jpg">
+<style>
+  :root { --bg:#0f1f18; --panel:#14281f; --text:#e6eee8; --muted:#9db3a6;
+          --mint:#6fd9a8; --lime:#c8ea4a; --coral:#f0624d; --line:#25402f; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family: Georgia, "Times New Roman", serif; font-size:20px; line-height:1.65;
+         border-top:9px solid var(--coral); }
+  .mono { font-family:"SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+  .wrap { max-width:740px; margin:0 auto; padding:0 22px; }
+  nav.top { padding:22px 0 0; font-size:14px; letter-spacing:2px; text-transform:uppercase; }
+  nav.top a { color:var(--mint); text-decoration:none; }
+  nav.top a:hover { color:var(--lime); }
+  .eyebrow { margin:1.6em 0 0; color:var(--mint); font-size:14px; letter-spacing:3px; text-transform:uppercase; }
+  h1 { margin:0.3em 0 0.15em; color:#fff; font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+       font-size:46px; line-height:1.1; letter-spacing:-1.5px; }
+  .deck { margin:0.4em 0 1.4em; color:var(--mint); font-size:22px; font-style:italic; }
+  h2 { margin:2.2em 0 0.5em; color:var(--lime); font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+       font-size:28px; line-height:1.25; letter-spacing:-0.5px; }
+  h3 { margin:1.8em 0 0.4em; color:var(--lime); font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+       font-size:22px; line-height:1.3; letter-spacing:-0.3px; }
+  p { margin:0 0 1.1em; }
+  strong { color:#fff; }
+  em { color:#d3e2d8; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--lime); }
+  ul, ol { margin:0 0 1.4em; padding-left:1.3em; }
+  li { margin-bottom:0.6em; }
+  li::marker { color:var(--mint); }
+  blockquote { margin:0 0 1.4em; padding:2px 0 2px 18px; border-left:4px solid var(--mint); color:#d3e2d8; font-style:italic; }
+  blockquote p { margin:0.4em 0; }
+  code { font-family:"SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+         font-size:0.85em; background:var(--panel); color:var(--lime);
+         padding:2px 6px; border-radius:4px; }
+  pre { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+        padding:16px 18px; overflow-x:auto; font-family:"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+        font-size:15px; line-height:1.55; color:var(--text); margin:0 0 1.4em; }
+  pre code { background:none; padding:0; font-size:inherit; color:inherit; border-radius:0; }
+  img { max-width:100%; height:auto; }
+  .illustration { display:block; width:100%; height:auto; margin:2em 0; border-radius:8px; }
+  .table-wrap { overflow-x:auto; margin:2em 0; border:1px solid var(--line); border-radius:8px; }
+  table { width:100%; border-collapse:collapse; font-size:17px; text-align:left; background:var(--panel); }
+  th, td { padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#193227; color:#fff; font-family:-apple-system,"Segoe UI",system-ui,sans-serif; font-size:16px; font-weight:600; }
+  tr:last-child td { border-bottom:none; }
+  hr { border:0; border-top:1px solid var(--line); margin:2.4em 0 1.4em; }
+  footer { padding:8px 0 60px; font-size:14px; color:var(--muted); }
+  footer p { margin:0 0 0.6em; }
+  @media (max-width:600px) { body{font-size:18px;} h2{font-size:24px;} h1{font-size:34px;} .deck{font-size:19px;} table{font-size:15px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top mono"><a href="https://markusvankempen.github.io/7-and-a-half-floor/">&larr; Floor 7&frac12;</a></nav>
+  <p class="eyebrow mono">Essay &middot; December 2026</p>
+  <h1>AI Killed the Keyboard Star</h1>
+  <p class="deck">What We Lost When Code Stopped Being Physical</p>
+  <img class="illustration" src="images/hero-ai-killed-the-keyboard-star.jpg" alt="AI Killed the Keyboard Star: What We Lost When Code Stopped Being Physical" width="1344" height="756">
+  <article>
+
+<p>When I was young, I bought computer magazines and typed programs into my Commodore 64.</p>
+
+<p>Not downloaded. Not copied and pasted. Typed.</p>
+
+<p>Line by line, from the printed page to the glowing screen. Then came the checksum&mdash;utilities like <a href="https://www.c64-wiki.de/wiki/Checksummer" target="_blank" rel="noopener"><em>64'er</em>&rsquo;s Checksummer</a> in Germany, or <a href="https://www.atarimagazines.com/compute/issue70/096_1_The_New_Automatic_Proofreader_For_Commodore.php" target="_blank" rel="noopener"><em>COMPUTE!'s Gazette</em>&rsquo;s Automatic Proofreader</a> and <a href="https://en.wikipedia.org/wiki/RUN_(magazine)" target="_blank" rel="noopener"><em>RUN</em>&rsquo;s Checksum</a> in North America. Every time you hit <code>RETURN</code>, a tiny program showed a checksum. If it didn&rsquo;t match the number&mdash;or two letters&mdash;printed next to the line, you stopped, squinted at the paper, and hunted down your typo.</p>
+
+<p>It took hours. An absurd amount of time compared with how we get software today.</p>
+
+<p>But when I finally hit <code>RUN</code> and it worked, I had more than a running program. I had the source code printed on paper, the magazine sitting on my shelf, and at least a rough mental map of how the program was put together. Nobody could revoke my license, push a breaking update overnight, or shut down a server and make it vanish.</p>
+
+<p>Today, I can ask an AI assistant to write a feature in seconds. I can pull in a hundred libraries with one command, clone a repository, and deploy an application without ever touching a disk.</p>
+
+<p>To be fair to history, the cloud and digital downloads cleared off the physical software shelf long before AI arrived. What AI finally retired is the person typing every line at the keyboard.</p>
+
+<p>That&rsquo;s extraordinary progress. Yet it leaves me with a quiet, nagging question:</p>
+
+<blockquote><p><strong>If the services we rely on disappeared tomorrow, what would we still hold in our hands&mdash;and could we actually put it back together?</strong></p></blockquote>
+
+<hr>
+
+<h2>Video killed the radio star. Did streaming kill the CD?</h2>
+
+<p>The Buggles&rsquo; song <em>Video Killed the Radio Star</em> always comes to mind when one technology seems to sweep another off the stage.</p>
+
+<p>Of course, radio didn&rsquo;t vanish. Neither did CDs or vinyl. What changed was our default relationship with the things we use.</p>
+
+<p>I used to buy an album and put the CD on a shelf. Playing it required the disc, a working player, and electricity. The collection took up real space, discs got scratched, and losing one meant buying it again.</p>
+
+<p>Now I open a streaming app and play almost anything in seconds. No wall of plastic cases. Endless discovery.</p>
+
+<p>Yet the music in my streaming library isn&rsquo;t quite the same as a CD on my shelf. It depends on a service, an account, licensing agreements, and usually an internet connection. Albums quietly disappear from catalogs. Accounts get locked. Even &ldquo;offline downloads&rdquo; can stop playing if an app can&rsquo;t phone home to verify your subscription.</p>
+
+<p>Neither arrangement is perfect. The real difference is <strong>who holds the copy&mdash;and how many things have to keep working for you to use it</strong>.</p>
+
+<p>Software took the same road.</p>
+
+<hr>
+
+<h2>From a box on the shelf to a chain in the cloud</h2>
+
+<p>Software used to arrive in cardboard boxes. Programming books came with floppy disks or CDs glued inside the back cover, packed with compilers, sample code, and tools. You could install a compiler from a disc, flip through a printed manual, and keep both on your shelf long after the publisher moved on.</p>
+
+<p>That never guaranteed software would run forever. Floppies rotted, manuals disappeared, and old binaries eventually outlived the hardware that ran them. Still, the copy was tangible. You could see it, label it, and put it somewhere safe.</p>
+
+<p>Today the box is gone. The source code lives in GitHub or another hosted forge. Dependencies arrive on demand from package registries. Builds run in hosted CI pipelines. Documentation lives on external web pages. The running app sits on someone else&rsquo;s cloud.</p>
+
+<img class="illustration" src="images/comic-from-c64-to-cloud.jpg" alt="From the Magazine to the Cloud Shelf to the Recovery Test" width="1344" height="756" loading="lazy">
+
+<p>All of that is wildly convenient&mdash;and in many ways far more reliable than a single scratched CD in a desk drawer. The cloud hasn&rsquo;t eliminated physical hardware; it still runs on real servers, drives, cables, and power plants with professional backup systems.</p>
+
+<p>The shift is simpler than that: <strong>the physical copy is now almost entirely someone else&rsquo;s responsibility.</strong></p>
+
+<p>That&rsquo;s a great trade on a normal Tuesday. It becomes a blind spot the moment we assume <em>someone else&rsquo;s backup</em> automatically means <em>we</em> can recover what we need, when we need it.</p>
+
+<hr>
+
+<h2>When the repo is there, but nothing builds</h2>
+
+<p>Imagine your team loses access to its repository host, package registry, or cloud account for a day. Maybe it&rsquo;s a major outage. Maybe a billing glitch or a security lockout freezes an organization account.</p>
+
+<p>Good news: someone has a local Git clone on their laptop, so the source code isn&rsquo;t gone.</p>
+
+<p>Now try building and running that application on a clean machine.</p>
+
+<p>Where do the third-party packages come from if the registry is unreachable? Is the exact compiler and runtime version documented and archived locally? Do the build and deployment scripts live in the repository, or are half of them trapped inside a hosted CI dashboard? Where are the environment configs, database migrations, and recovery runbooks?</p>
+
+<p>Some teams can answer every one of those questions in five minutes. Plenty of others discover the hard way that a copy of the source code is only one piece of a working system.</p>
+
+<blockquote><p><strong>A backup is not the same thing as a tested recovery.</strong></p></blockquote>
+
+<hr>
+
+<h2>And now the code is written for us too</h2>
+
+<p>There is a second shift since those Commodore 64 afternoons, and it stacks directly on top of the cloud.</p>
+
+<p>Back then, typing a program from a magazine forced you to look at every line&mdash;even the parts you only half-understood. It was slow, tedious friction, and it quietly built familiarity.</p>
+
+<p>AI strips away that friction. It drafts features, explains cryptic stack traces, writes tests, and navigates unfamiliar repos in seconds. I love what it lets me build&mdash;I have zero nostalgia for hunting a missing comma in BASIC at midnight.</p>
+
+<p>But as I explored in <a href="https://markusvankempen.github.io/7-and-a-half-floor/the-true-cost-of-losing-ai/">AI Is Offline &mdash; Let&rsquo;s Go for Coffee and Wait!</a>, speed creates a second layer of dependency. When an AI assistant generates a large subsystem&mdash;and also becomes the primary way the team understands how that subsystem works&mdash;losing the assistant turns recovery into archaeology, even when the Git repository is sitting safely on your drive.</p>
+
+<p>The C64 magazine gave me a physical copy of the program. Typing it gave me a reason to read it. Today, both the <strong>copy</strong> and the <strong>comprehension</strong> can quietly slip out of our hands at the same time.</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Dimension</th>
+        <th>Then (The Physical Shelf)</th>
+        <th>Now (The Cloud &amp; AI Chain)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Medium</strong></td>
+        <td>Paper, tape, scratched CDs</td>
+        <td>Someone else&rsquo;s computer</td>
+      </tr>
+      <tr>
+        <td><strong>Who Owns It</strong></td>
+        <td>You (on your actual shelf)</td>
+        <td>Terms of Service apply</td>
+      </tr>
+      <tr>
+        <td><strong>Needs to Run</strong></td>
+        <td>A machine and a wall outlet</td>
+        <td>Wi-Fi, 4 logins, 3 API keys</td>
+      </tr>
+      <tr>
+        <td><strong>Verification</strong></td>
+        <td>Squinting at line 240</td>
+        <td>&ldquo;Looks good to me&rdquo; (AI wrote the tests)</td>
+      </tr>
+      <tr>
+        <td><strong>Understanding</strong></td>
+        <td>You typed every single bug</td>
+        <td>Ask the bot (if it&rsquo;s online)</td>
+      </tr>
+      <tr>
+        <td><strong>Lifespan</strong></td>
+        <td>Until the paper or floppy rots</td>
+        <td>Until the credit card expires</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<img class="illustration" src="images/table-then-vs-now.jpg" alt="Code on the Shelf vs. Code in the Cloud: Then vs. Now" width="1344" height="756" loading="lazy">
+
+<hr>
+
+<h2>If the lights go out, could we rebuild?</h2>
+
+<p>Whenever I think about this, my mind jumps to the extreme version: <em>what if the power went out worldwide for a long stretch? Could humanity recover its code?</em></p>
+
+<p>The honest answer isn&rsquo;t &ldquo;we&rsquo;re doomed.&rdquo; Modern software is replicated across millions of machines, and serious people have already built real arks for open-source code:</p>
+
+<p><strong>GitHub&rsquo;s Arctic Code Vault.</strong> In July 2020, <a href="https://archiveprogram.github.com/arctic-vault/" target="_blank" rel="noopener">GitHub&rsquo;s Archive Program</a> deposited a February 2020 snapshot of active public repositories&mdash;roughly 21 terabytes of code&mdash;onto 186 reels of photosensitive <code>piqlFilm</code> designed to last 1,000 years, buried 250 meters deep in permafrost inside a decommissioned coal mine in Svalbard, Norway. Even that archive is source, not a running system: it stored each default branch as it stood that day, and skipped most large binaries.</p>
+
+<p><strong>Software Heritage.</strong> The <a href="https://www.softwareheritage.org/" target="_blank" rel="noopener">Software Heritage</a> archive continuously collects and preserves public source code across forges and package registries&mdash;now holding more than 30 billion unique source files across more than 440 million software origins.</p>
+
+<p><strong>The Internet Archive.</strong> Its <a href="https://archive.org/details/software" target="_blank" rel="noopener">Software Collection</a> preserves decades of vintage computing history, manuals, magazines, and runnable emulators.</p>
+
+<p>Even personally, I still keep physical backups of my own important work&mdash;something most people no longer bother with.</p>
+
+<p>So the real risk isn&rsquo;t that <em>all code on Earth</em> vanishes overnight. A global blackout would bring far bigger problems than missing repositories anyway.</p>
+
+<p>The realistic risk is much closer to home: <strong>a regional outage, a locked cloud account, a retired service, or an AI provider going dark when you need to rebuild a critical system.</strong> And in that scenario, the bottleneck isn&rsquo;t just missing source files&mdash;it&rsquo;s missing <strong>toolchains, dependencies, build environments, and human understanding</strong>.</p>
+
+<hr>
+
+<h2>A practical recovery test (no CDs required)</h2>
+
+<p>None of this means burning your repositories onto CDs and moving back to 1995. You don&rsquo;t need a private copy of the entire internet.</p>
+
+<p>You just need to know what it takes to rebuild the things that actually matter&mdash;<em>before</em> an outage forces you to find out. Pick one critical project this month and run a small recovery exercise:</p>
+
+<ul>
+  <li><strong>1. Check your independent copy.</strong> Verify that a current mirror or offline archive of the source code exists outside your primary hosting provider.</li>
+  <li><strong>2. Map the full build chain.</strong> List the exact runtime, compiler, package dependencies, container base images, and secrets/config required to build and run it from scratch&mdash;not just the repo URL.</li>
+  <li><strong>3. Try a clean-room build.</strong> Restore and build the project in a fresh environment with the service you&rsquo;re testing (your primary host, registry, or AI assistant) switched off.</li>
+  <li><strong>4. Write down what broke.</strong> Record every missing dependency, undocumented step, and tribal assumption&mdash;and put those notes in human-readable docs right inside the repo.</li>
+</ul>
+
+<hr>
+
+<h2>Keep the convenience. Keep a way back.</h2>
+
+<p>I don&rsquo;t miss squinting at tiny magazine print or chasing a single swapped character on line 240. And I wouldn&rsquo;t trade today&rsquo;s cloud tooling and AI assistants for a shelf of scratched discs.</p>
+
+<p>What I do miss is how <strong>visible</strong> ownership used to be. The program was on the page. The compiler was on the disc. If you wanted a backup, you knew nobody else was making one for you.</p>
+
+<p>Today our code, our dependencies, and our understanding are spread across cloud platforms, registries, and AI models. That makes us faster than any generation of builders before us&mdash;and makes it remarkably easy to forget who holds the keys.</p>
+
+<p>Streaming didn&rsquo;t really kill the CD, the cloud didn&rsquo;t destroy the physical server, and AI didn&rsquo;t make software engineering obsolete. Every new convenience simply changes what we have to protect on purpose.</p>
+
+<p>So here&rsquo;s my question for you. <strong>What was the first program you ever typed in by hand&mdash;and if the services your team relies on every day went offline tomorrow, what could you actually rebuild yourself?</strong> Tell me in the comments.</p>
+
+<p>Cheers,<br />
+Markus</p>
+
+<p>No bug &#128027; too small, no syntax too weird &#128269; &#129488; &#128296; &#129302;</p>
+
+<hr />
+<p><em>More from Floor 7&frac12;: <a href="../the-true-cost-of-losing-ai/">AI Is Offline &mdash; Let&rsquo;s Go for Coffee and Wait!</a> &middot; <a href="../the-ai-jedi-mind-trick/">The AI Jedi Mind Trick</a> &middot; <a href="../dear-robot-leave-this-line-alone/">Dear Robot, Leave This Line Alone</a></em></p>
+  </article>
+  <hr>
+  <footer class="mono">
+    <p>Research &middot; Floor 7&frac12; &middot; Mind your head.</p>
+    <p><a href="https://markusvankempen.github.io/7-and-a-half-floor/">7-and-a-half-floor</a> &middot; <a href="https://www.linkedin.com/in/markusvankempen">LinkedIn</a> &middot; <a href="https://github.com/markusvankempen">GitHub</a></p>
+  </footer>
+</div>
+</body>
+</html>
